@@ -77,7 +77,8 @@ This project helped me improve my skills in:
 ---
 ## Dashboard Preview
 
-<img width="1300" height="726" alt="dashboard png" src="https://github.com/user-attachments/assets/328dece6-993b-41a8-aa61-6477996c1b31" /> 
+<img width="1293" height="721" alt="my first Dashboard" src="https://github.com/user-attachments/assets/87e2f388-5d8c-4794-8f5f-966ad57e48f3" />
+
 ---
 
 ## Conclusion
